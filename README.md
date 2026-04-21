@@ -1,2 +1,4 @@
 # Garay-post1-u7
-Actividad Post-Contenido 1 / Unidad 7
+
+Unidad 7: Patrones Arquitectónicos I Post-Contenido 1
+
